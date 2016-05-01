@@ -81,4 +81,4 @@ Include widget_xxx.html to corresponding rooms_xyz.html and call widget. Paramet
 
 
 ***
-Check that permissions of copied/created files are correctly (your webserver must have read access)  
+Check that permissions of copied/created files are correctly, your webserver must have read access. You can use chmod/chown to adopt permissions on unix/linux based opearation systems.
